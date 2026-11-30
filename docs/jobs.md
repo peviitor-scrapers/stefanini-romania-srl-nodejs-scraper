@@ -10,11 +10,11 @@
 | Location | Bucureşti Sectorul 1 |
 | Website | [https://stefanini.com](https://stefanini.com) |
 | Careers | [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
 ## Current Job Listings (20)
 
-_Generated: 2026-11-28T15:22:32.677Z_
+_Generated: 2026-11-30T18:57:06.569Z_
 
 ### Senior Go Developer
 
