@@ -10,22 +10,22 @@
 | Location | Bucureşti Sectorul 1 |
 | Website | [https://stefanini.com](https://stefanini.com) |
 | Careers | [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (16)
+## Current Job Listings (15)
 
-_Generated: 2026-12-07T19:00:18.375Z_
-
-### Python and Java AWS Developer
-
-- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45681&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45681&apply=yes&country=Romania&)
-- **Location:** Bucharest, România
-- **Status:** scraped
+_Generated: 2026-12-08T18:03:10.707Z_
 
 ### Hybrid Cloud & Infrastructure Enterprise Architect
 
 - **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45680&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45680&apply=yes&country=Romania&)
 - **Location:** România
+- **Status:** scraped
+
+### Python and Java AWS Developer
+
+- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45681&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45681&apply=yes&country=Romania&)
+- **Location:** Bucharest, România
 - **Status:** scraped
 
 ### Digital Workplace Platforms Solution Architect
@@ -98,12 +98,6 @@ _Generated: 2026-12-07T19:00:18.375Z_
 
 - **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45408&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45408&apply=yes&country=Romania&)
 - **Location:** România
-- **Status:** scraped
-
-### Senior Embedded Software Engineer
-
-- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=41540&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=41540&apply=yes&country=Romania&)
-- **Location:** România, România
 - **Status:** scraped
 
 ### ANALIST
