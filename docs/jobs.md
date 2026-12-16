@@ -12,9 +12,15 @@
 | Careers | [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania) |
 | Last Scraped | 2026-12-16 |
 
-## Current Job Listings (19)
+## Current Job Listings (18)
 
-_Generated: 2026-12-16T02:10:22.068Z_
+_Generated: 2026-12-16T16:59:44.805Z_
+
+### Cybersecurity PAM Engineer
+
+- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45677&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45677&apply=yes&country=Romania&)
+- **Location:** România
+- **Status:** scraped
 
 ### .NET Full Stack Developer
 
@@ -50,18 +56,6 @@ _Generated: 2026-12-16T02:10:22.068Z_
 
 - **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45651&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45651&apply=yes&country=Romania&)
 - **Location:** România
-- **Status:** scraped
-
-### Cybersecurity PAM Engineer
-
-- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45677&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45677&apply=yes&country=Romania&)
-- **Location:** România
-- **Status:** scraped
-
-### Python AWS Developer
-
-- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45681&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45681&apply=yes&country=Romania&)
-- **Location:** Bucharest, România
 - **Status:** scraped
 
 ### Hybrid Cloud & Infrastructure Enterprise Architect
