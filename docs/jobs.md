@@ -10,11 +10,23 @@
 | Location | Bucureşti Sectorul 1 |
 | Website | [https://stefanini.com](https://stefanini.com) |
 | Careers | [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (21)
+## Current Job Listings (22)
 
-_Generated: 2026-12-17T12:48:02.850Z_
+_Generated: 2026-12-18T12:26:40.269Z_
+
+### Cloud Security & Compliance Lead
+
+- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45702&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45702&apply=yes&country=Romania&)
+- **Location:** România
+- **Status:** scraped
+
+### HCI Cloud DevOps Engineer
+
+- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45705&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45705&apply=yes&country=Romania&)
+- **Location:** România
+- **Status:** scraped
 
 ### Cloud DevOps Administrator (Azure)
 
@@ -26,12 +38,6 @@ _Generated: 2026-12-17T12:48:02.850Z_
 
 - **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45708&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45708&apply=yes&country=Romania&)
 - **Location:** România, România
-- **Status:** scraped
-
-### Cloud Security & Compliance Lead
-
-- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45702&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45702&apply=yes&country=Romania&)
-- **Location:** România
 - **Status:** scraped
 
 ### Cybersecurity PAM Engineer
