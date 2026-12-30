@@ -10,11 +10,17 @@
 | Location | Bucureşti Sectorul 1 |
 | Website | [https://stefanini.com](https://stefanini.com) |
 | Careers | [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania) |
-| Last Scraped | 2026-12-29 |
+| Last Scraped | 2026-12-30 |
 
 ## Current Job Listings (20)
 
-_Generated: 2026-12-29T14:52:12.206Z_
+_Generated: 2026-12-30T13:59:43.686Z_
+
+### Cloud DevOps Administrator (Azure)
+
+- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45706&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45706&apply=yes&country=Romania&)
+- **Location:** România
+- **Status:** scraped
 
 ### Senior DevOps Engineer
 
@@ -37,12 +43,6 @@ _Generated: 2026-12-29T14:52:12.206Z_
 ### HCI Cloud DevOps Engineer
 
 - **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45705&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45705&apply=yes&country=Romania&)
-- **Location:** România
-- **Status:** scraped
-
-### Cloud DevOps Administrator (Azure)
-
-- **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45706&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45706&apply=yes&country=Romania&)
 - **Location:** România
 - **Status:** scraped
 
