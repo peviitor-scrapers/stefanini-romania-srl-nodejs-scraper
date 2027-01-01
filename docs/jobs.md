@@ -10,11 +10,11 @@
 | Location | Bucureşti Sectorul 1 |
 | Website | [https://stefanini.com](https://stefanini.com) |
 | Careers | [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/process_jobsearch.asp?country=Romania) |
-| Last Scraped | 2026-12-31 |
+| Last Scraped | 2027-01-01 |
 
-## Current Job Listings (20)
+## Current Job Listings (19)
 
-_Generated: 2026-12-31T14:15:23.233Z_
+_Generated: 2027-01-01T14:48:57.396Z_
 
 ### Cloud DevOps Administrator (Azure)
 
@@ -127,11 +127,5 @@ _Generated: 2026-12-31T14:15:23.233Z_
 ### OT Cybersecurity Engineer
 
 - **URL:** [https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45408&apply=yes&country=Romania&](https://jobs2.smartsearchonline.com/StefaniniEMEA/jobs/jobdetails.asp?jo_num=45408&apply=yes&country=Romania&)
-- **Location:** România
-- **Status:** scraped
-
-### ANALIST
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3421698](https://mediere.anofm.ro/app/module/mediere/job/3421698)
 - **Location:** România
 - **Status:** scraped
